@@ -1,0 +1,9 @@
+name = "ctrlp-mcp-licitacoes"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# O token de acesso NAO fica aqui. Cadastre-o como segredo:
+#   npx wrangler secret put MCP_TOKEN
+[observability]
+enabled = true
